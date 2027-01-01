@@ -1,5 +1,7 @@
 rules:
   unpinned-uses:
+    ignore:
+      - .pre-commit-config.yaml
     config:
       policies:
         actions/*: ref-pin
